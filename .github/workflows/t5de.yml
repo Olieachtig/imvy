@@ -1,0 +1,47 @@
+name: T5DE
+
+on: push
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - uses: actions/checkout@v2
+      - name: Setup IMVU Version
+        run: |
+          $ENV:VERSION = $(cat VERSION)
+          echo ("VERSION=" + $ENV:VERSION) >> $ENV:GITHUB_ENV
+      - name: Setup Python 2.7
+        uses: actions/setup-python@v2
+        with:
+          python-version: '2.x'
+      - name: Install Python Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Patch Installer
+        run: |
+          python -m t5de
+      - name: Install NSIS
+        run: |
+          irm get.scoop.sh -outfile 'install.ps1'
+          .\install.ps1 -RunAsAdmin
+          scoop bucket add extras
+          scoop install nsis
+      - name: Build Installer
+        uses: joncloud/makensis-action@v3.3
+        with:
+          script-file: "./scripts/install.nsi"
+      - name: Upload Artifact
+        uses: actions/upload-artifact@v1.0.0
+        with:
+          name: T5DE-${{ env.VERSION }}.exe
+          path: T5DE-${{ env.VERSION }}.exe
+      - name: Upload Release
+        uses: softprops/action-gh-release@v1
+        if: startsWith(github.ref, 'refs/tags/')
+        with:
+          files: T5DE-${{ env.VERSION }}.exe
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
