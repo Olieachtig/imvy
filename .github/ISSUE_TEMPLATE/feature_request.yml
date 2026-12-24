@@ -1,0 +1,38 @@
+name: Feature request
+description: Suggest an improvement for IMVY.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        IMVY is an unofficial modification of IMVU Classic 554.10. It is not
+        affiliated with or endorsed by IMVU. Do not include passwords, tokens,
+        cookies, authentication files, or private chat logs.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What problem should this feature solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: input
+    id: imvy_version
+    attributes:
+      label: IMVY version
+      placeholder: "0.5-stable"
+    validations:
+      required: true
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope check
+      options:
+        - label: I understand IMVY only targets IMVU Classic build 554.10.
+          required: true

@@ -15,11 +15,12 @@ not maintained.
 Please report security issues privately. Do not open a public issue for a
 suspected vulnerability.
 
-Report to: <SECURITY_CONTACT_PLACEHOLDER>
+Report privately using GitHub Security Advisories:
+https://github.com/Syahid-Oz/imvy/security/advisories/new
 
-Replace this placeholder with a real contact address before publishing a
-release. Until then, use GitHub's private vulnerability reporting if enabled
-for this repository.
+If private reporting is unavailable, open a minimal public issue that asks
+for a private contact channel. Do not include vulnerability details in a
+public issue.
 
 ## Responsible disclosure
 

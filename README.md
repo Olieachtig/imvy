@@ -1,6 +1,6 @@
 # IMVY
 
-[![Download IMVY 0.5 stable](https://img.shields.io/badge/Download-IMVY%200.5%20stable-blue?style=for-the-badge)](https://github.com/Syahid-Oz/imvy/releases/tag/v0.5-stable)
+[![Download IMVY 0.5 Public Beta](https://img.shields.io/badge/Download-IMVY%200.5%20Public%20Beta-orange?style=for-the-badge)](https://github.com/Syahid-Oz/imvy/releases/tag/v0.5-stable)
 
 IMVY is an independent open-source modification of IMVU Classic focused on
 usability, performance, and chat functionality.
@@ -18,10 +18,10 @@ installation. IMVY does not promise immunity from account bans.
 
 - Unlocked photo mode in the shop (including `*hiressnap` and `*hiresnobg`)
 - New room list filters: "Non-Empty" and "1 Person"
-- Removed IMVU tracking: no device fingerprinting, no crash reports
+- Removed device fingerprinting and crash-report code paths (some IMVU telemetry remains)
 - Removed "Shop Together" upsell ads
 - Modern emoji in chat (Twemoji pictures, emoji picker, text shortcuts)
-- Smoother 60 FPS gameplay
+- Frame-rate patch for smoother gameplay (actual FPS not yet measured)
 - Installs to its own folder and leaves your official IMVU untouched
 
 ## Screenshots
@@ -41,7 +41,7 @@ installation. IMVY does not promise immunity from account bans.
 
 ## System requirements
 
-- Windows.
+- Windows 10 or Windows 11 (64-bit recommended).
 - An existing or installable IMVU Classic 554.10 client (the build downloads
   it automatically).
 - Internet access for the first emoji image download.
@@ -72,7 +72,8 @@ set APP_VERSION=0.5-stable-554.10
 python2.7 -m t5de --patch
 python3 ./scripts/apply_emoji.py --imvu-dir ./IMVUClient
 
-makensis ./scripts/install.nsi
+cd scripts
+makensis install.nsi
 ```
 
 ## Privacy overview

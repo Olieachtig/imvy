@@ -18,6 +18,7 @@
 
 ## Submitting pull requests
 
+- Test your changes before submitting a pull request.
 - Describe what the change does and why.
 - Keep one logical change per pull request.
 - Update documentation when behaviour changes.
@@ -30,7 +31,10 @@ Open a GitHub issue with:
 - IMVU version.
 - Steps to reproduce.
 - Expected and actual behaviour.
-- Relevant log excerpts (remove personal data).
+- Relevant sanitized log excerpts (remove personal data).
+
+Never include passwords, session tokens, authentication files, cookies, or
+private chat logs in an issue or pull request.
 
 ## Testing
 

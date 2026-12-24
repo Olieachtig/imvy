@@ -26,7 +26,9 @@ set APP_VERSION=0.5-stable-554.10
 python2.7 -m t5de --patch
 python3 ./scripts/apply_emoji.py --imvu-dir ./IMVUClient
 
-makensis ./scripts/install.nsi
+cd scripts
+makensis install.nsi
+cd ..
 ```
 
 PowerShell uses `$env:IMVU_VERSION="554.10"` instead of `set`.

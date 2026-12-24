@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/Syahid-Oz/imvy/security/advisories/new
+    about: Report security issues privately. Do not open a public issue.
+  - name: IMVY documentation
+    url: https://github.com/Syahid-Oz/imvy/tree/master/docs
+    about: Read build, privacy, dependency, and beta testing docs.

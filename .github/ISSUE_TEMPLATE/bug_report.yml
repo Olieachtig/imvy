@@ -1,0 +1,75 @@
+name: Bug report
+description: Report a problem with IMVY.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        IMVY is an unofficial modification of IMVU Classic 554.10. It is not
+        affiliated with or endorsed by IMVU.
+
+        Never include passwords, session tokens, authentication files,
+        cookies, or private chat logs. Remove personal data from logs before
+        posting.
+  - type: input
+    id: imvy_version
+    attributes:
+      label: IMVY version
+      placeholder: "0.5-stable"
+    validations:
+      required: true
+  - type: input
+    id: imvu_build
+    attributes:
+      label: IMVU Classic build
+      description: IMVY targets build 554.10 only.
+      placeholder: "554.10"
+    validations:
+      required: true
+  - type: input
+    id: windows_version
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11 23H2 64-bit"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Install IMVY.
+        2. Launch and log in.
+        3. Enter a room.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant sanitized logs
+      description: Paste only the relevant lines. Remove usernames, IDs, tokens, and private chat.
+      render: text
+    validations:
+      required: false
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety check
+      options:
+        - label: I did not include passwords, tokens, cookies, authentication files, or private chat logs.
+          required: true
+        - label: I understand IMVY is unofficial and may violate IMVU's Terms of Service.
+          required: true
