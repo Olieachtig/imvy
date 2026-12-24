@@ -1,9 +1,9 @@
 !include "FileFunc.nsh"
 !include "MUI2.nsh"
 
-!define APPNAME "T5DE"
+!define APPNAME "IMVY"
 !define IMVU_VERSION $%IMVU_VERSION%
-!define T5DE_VERSION $%T5DE_VERSION%
+!define IMVY_VERSION $%IMVY_VERSION%
 !define APP_VERSION $%APP_VERSION%
 !define APP_EXE "IMVUClient.exe"
 
@@ -16,12 +16,12 @@
 ; General
 
   Name "${APPNAME}"
-  BrandingText "T5DE ${APP_VERSION}"
+  BrandingText "IMVY ${APP_VERSION}"
 
   OutFile "${OUTDIR}\${APPNAME}-${APP_VERSION}.exe"
   Unicode true
 
-  InstallDir "$LOCALAPPDATA\IMVUClient"
+  InstallDir "$LOCALAPPDATA\IMVY"
   InstallDirRegKey HKCU "Software\${APPNAME}" ""
 
   RequestExecutionLevel user
@@ -38,8 +38,8 @@
   Var SMDIR
 
 ; Interface Settings
-  !define MUI_ICON "t5de.ico"
-  !define MUI_UNICON "t5de.ico"
+  !define MUI_ICON "imvy.ico"
+  !define MUI_UNICON "imvy.ico"
 
   !define MUI_ABORTWARNING
   !define MUI_FINISHPAGE_NOAUTOCLOSE
