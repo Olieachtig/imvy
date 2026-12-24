@@ -26,5 +26,9 @@ class ChecksumPatcher(Patcher):
         print('REMOVING: CHECKSUM.TXT')
         os.remove(os.path.join(self.cwd, 'checksum.txt'))
 
+        fingerprint_exe = os.path.join(self.cwd, 'IMVUClient', 'devicefingerprint.exe')
         print('REMOVING: DEVICEFINGERPRINT.EXE')
-        os.remove(os.path.join(self.cwd, 'IMVUClient', 'devicefingerprint.exe'))
+        if os.path.isfile(fingerprint_exe):
+            os.remove(fingerprint_exe)
+        else:
+            print('SKIPPING: DEVICEFINGERPRINT.EXE NOT FOUND')
