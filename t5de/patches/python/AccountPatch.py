@@ -5,16 +5,11 @@ class AccountPatch(PythonPatch):
     def __init__(self):
         super(AccountPatch, self).__init__()
 
-        self.register("ENABLE_CREATOR", "library/imvu/account.py", r'def isCreator')
         self.register("DISABLE_CLIENT_ADS", "library/imvu/account.py", r'def showClientAds')
         self.register("DISABLE_ROOM_ADS", "library/imvu/account.py", r'def showRoomLoadingAds')
 
     def patch(self, context):
-        if context.pattern == "ENABLE_CREATOR":
-            context.write(context.line)
-            context.write("return True\n", indent=2)
-            context.write(context.line.replace("isCreator", "chkCreator"))
-        elif context.pattern == "DISABLE_CLIENT_ADS":
+        if context.pattern == "DISABLE_CLIENT_ADS":
             context.write(context.line)
             context.write("return False\n", indent=2)
             context.seek(5)

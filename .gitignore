@@ -309,3 +309,8 @@ IMVUClient
 imvuContent
 library
 *.exe
+# T5DE/IMVY build helpers (the template above ignores all scripts)
+!scripts/decompile_file.py
+!scripts/apply_emoji.py
+!scripts/emoji/
+!scripts/emoji/**

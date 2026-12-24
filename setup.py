@@ -13,10 +13,10 @@ execfile('t5de/version.py')
 # noinspection PyUnresolvedReferences
 version = __version__
 
-print('Running T5DE patcher setup v%s' % version)
+print('Running IMVY patcher setup v%s' % version)
 
 setup(
-    name='T5DE',
+    name='IMVY',
     version=version,
     description='A modified IMVU client that unlocks useful features.',
     long_description=README,
