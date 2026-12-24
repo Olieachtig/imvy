@@ -111,7 +111,7 @@ class Client:
 
         shutil.copytree(
             Client.CLIENT_PATH, os.path.join(self.cwd, 'IMVUClient'),
-            ignore=shutil.ignore_patterns('*.lock')
+            ignore=shutil.ignore_patterns('*.lock', 'devicefingerprint.pyd', 'devicefingerprint.exe')
         )
 
     def patch(self, patchers, dry_run=False):
