@@ -46,9 +46,6 @@ IMVY is not affiliated with or endorsed by IMVU.
   <img src="t5de/assets/FPS.gif" alt="60 FPS" />
 </p>
 
-<p align="center">
-  <img src="t5de/assets/PhotoMode.gif" alt="Photo mode" />
-</p>
 
 ## Install
 
