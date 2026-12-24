@@ -4,7 +4,9 @@
 
 A modified IMVU Classic client that unlocks useful features.
 
-![IMVY banner](images/banner.png)
+<p align="center">
+  <img src="t5de/assets/Banner.png" alt="IMVY banner" />
+</p>
 
 ## Download
 
@@ -32,13 +34,21 @@ IMVY is not affiliated with or endorsed by IMVU.
 
 ## Screenshots
 
-![Chat with emoji](images/chat-emoji.png)
+<p align="center">
+  <img src="t5de/assets/ChatEmoji.gif" alt="Chat with emoji" />
+</p>
 
-![Emoji picker](images/emoji-picker.png)
+<p align="center">
+  <img src="t5de/assets/EmojiPicker.gif" alt="Emoji picker" />
+</p>
 
-![Room filters](images/room-filters.png)
+<p align="center">
+  <img src="t5de/assets/FPS.gif" alt="60 FPS" />
+</p>
 
-![Photo mode](images/photo-mode.png)
+<p align="center">
+  <img src="t5de/assets/PhotoMode.gif" alt="Photo mode" />
+</p>
 
 ## Install
 
