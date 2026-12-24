@@ -1,0 +1,13 @@
+{
+  "project": "IMVY",
+  "version": "0.5-stable",
+  "target_imvu_build": "554.10",
+  "installer_filename": "IMVY-0.5-stable-554.10.exe",
+  "file_size_bytes": 132383416,
+  "sha256": "429fca1706ad40b1e2acf22a9f28e14c6071b2df6982eb3f161786461c531613",
+  "build_commit": "122af946a72ce58f44be78f26ffdcff4a50a96aa",
+  "build_timestamp_utc": "2026-12-24T16:12:17Z",
+  "signing_status": "unsigned",
+  "build_provenance": "not_attested_locally",
+  "notes": "Build performed locally on Windows. Full installer build succeeded. Runtime verification not performed in this pass."
+}
